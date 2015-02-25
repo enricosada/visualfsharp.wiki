@@ -13,7 +13,6 @@ For F# 4.0 development
 ###Additional frameworks
 
 - [Git for windows](http://msysgit.github.io/)
-- [NUnit](http://nunit.org/?p=download) (version 2.6.3 is known to be supported)
 - [Perl](http://www.perl.org/get.html#win32) (ActiveState 5.16.3 is known to be supported)
 - [.NET 3.5](http://www.microsoft.com/en-us/download/details.aspx?id=21)
 - [.NET 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)
